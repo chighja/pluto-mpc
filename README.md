@@ -1,6 +1,37 @@
+<p align="center"><img src="branding/big1990-logo.png" alt="BIG1990" width="220"></p>
+
 # Pluto
 
 A Jupiter-8-style polyphonic synthesizer for Akai MPC standalone (MPC OS 3.10.1+, External Plugin Support), by BIG1990. Not an emulation of any specific instrument; the name and sound are original.
+
+
+## Screens (approximate previews)
+These are mock-ups rendered from the real skin graphics with sample values; the plugin runs on the MPC touchscreen (1280x628).
+
+**DELAY**
+
+![Pluto DELAY](docs/previews/pluto-delay.jpg)
+
+**EQ**
+
+![Pluto EQ](docs/previews/pluto-eq.jpg)
+
+**FILTER**
+
+![Pluto FILTER](docs/previews/pluto-filter.jpg)
+
+**MOD FX**
+
+![Pluto MOD FX](docs/previews/pluto-mod-fx.jpg)
+
+**OSC**
+
+![Pluto OSC](docs/previews/pluto-osc.jpg)
+
+**PLAY**
+
+![Pluto PLAY](docs/previews/pluto-play.jpg)
+
 
 ## Sound engine
 - 8 voices; modes: **Poly** (8x1), **Dual** (4x2 stacked), **Unison** (1x8), **Solo** (mono, last-note priority, portamento, legato).
@@ -40,4 +71,4 @@ This folder is a plugin project for the [MPC Plugin Builder SDK](https://github.
 
 - `releases/` holds the last packaged build (pluto-1.2.0-mpc.zip).
 - `presets/` has the preset specs and generator scripts. `gen_presets.py` writes `src/presets.inc`. The measure/sweep scripts in `presets/tests/` normalise and check preset loudness with a scripted host (paths inside are for the original workspace).
-- `tools/art2/` and `tools/gen/` generate the skins and page backgrounds. They expect the BIG1990 logo image and fonts from the original workspace, which are not included here.
+- `tools/art2/` and `tools/gen/` generate the skins and page backgrounds. The logo is in `branding/` and the fonts are in `tools/fonts/`; some scripts still point at absolute paths from the original workspace, so adjust those if you re-run them.

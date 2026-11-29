@@ -1,0 +1,1 @@
+Fonts used by the skin/page generators (Michroma, Exo 2, Orbitron, Audiowide, Racing Sans One, Russo One, Saira). All are distributed under the SIL Open Font License 1.1 by their authors; see each family's page on Google Fonts / Fontsource for the license text and credits. They are included here only so the art scripts can run.

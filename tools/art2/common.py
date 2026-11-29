@@ -1,6 +1,8 @@
 import numpy as np, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-FD="/home/claude/work/fonts/ttf/"
+import os
+_HERE=os.path.dirname(os.path.abspath(__file__))
+FD=os.path.join(_HERE,"..","fonts")+os.sep
 W,H=1280,628
 SLOT_X=[64,355,646,937]; SLOT_Y=[45,196,346,497]; SLOT_W,SLOT_H=278,107
 def font(name,px): return ImageFont.truetype(FD+name,int(px))
@@ -24,7 +26,7 @@ def lerp(a,b,t): return tuple(a[i]+(b[i]-a[i])*t for i in range(len(a)))
 def grad3(stops,t):
     t=min(max(t,0),1); n=len(stops)-1; i=min(int(t*n),n-1); return lerp(stops[i],stops[i+1],t*n-i)
 def logo_img(color,height=28):
-    lg=Image.open("/mnt/user-data/uploads/d6b86a30-image.png").convert("RGBA").crop((120,470,1175,688))
+    lg=Image.open(os.path.join(_HERE,"..","..","branding","big1990-logo.png")).convert("RGBA").crop((120,470,1175,688))
     a=np.array(lg); lum=a[:,:,:3].max(axis=2)
     a[:,:,3]=np.clip((lum.astype(int)-12)*8,0,255).astype("uint8"); a[:,:,0],a[:,:,1],a[:,:,2]=color
     lg=Image.fromarray(a); lg=lg.crop(lg.getbbox())
