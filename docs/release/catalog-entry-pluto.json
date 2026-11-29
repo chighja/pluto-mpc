@@ -1,0 +1,19 @@
+{
+ "id": "pluto",
+ "name": "Pluto",
+ "author": "BIG1990",
+ "repo": "chighja/pluto-mpc",
+ "kind": "instrument",
+ "style": "polysynth",
+ "tags": [
+  "analog",
+  "polysynth",
+  "jupiter-style",
+  "pads",
+  "brass"
+ ],
+ "license": "MIT",
+ "summary": "Jupiter-8-style 8-voice analog polysynth with EQ, Phaser, Chorus and Delay. 105 original presets in 9 banks. Tested offline only (SDK host simulator); not yet run on a device. Needs MPC OS 3.10.1 or later.",
+ "screenshot": "https://raw.githubusercontent.com/chighja/pluto-mpc/v1.2.0/docs/previews/pluto-filter.jpg",
+ "asset_pattern": "*-mpc-armv7.zip"
+}
