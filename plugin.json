@@ -1,0 +1,17 @@
+{
+  "name": "Pluto",
+  "manufacturer": "BIG1990",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "BhWB",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/pluto-arm32.so",
+  "file64": "VST/pluto-arm64.so",
+  "description": "Pluto: a Jupiter-8-style 8-voice analog polysynth with EQ, phaser, chorus and delay, and 105 presets in 9 banks.",
+  "author": "BIG1990",
+  "url": "",
+  "license": "MIT"
+}

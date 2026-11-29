@@ -1,0 +1,397 @@
+{
+  "kit": {
+    "theme": "violet",
+    "accent": "ffb026ff"
+  },
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "OSC",
+      "background": "bg_osc.png",
+      "controls": [
+        {
+          "param": "Osc1 Range",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Osc1 Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Osc1 PW",
+          "widget": "knob"
+        },
+        {
+          "param": "Osc1 Level",
+          "widget": "fader"
+        },
+        {
+          "param": "Osc2 Range",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Osc2 Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Osc2 PW",
+          "widget": "knob"
+        },
+        {
+          "param": "Osc2 Level",
+          "widget": "fader"
+        },
+        {
+          "param": "Osc2 Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Cross Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise",
+          "widget": "fader"
+        },
+        {
+          "param": "Env>Pitch",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Env Dest",
+          "widget": "switch"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Volume",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "FILTER",
+      "background": "bg_filter.png",
+      "controls": [
+        {
+          "param": "HPF",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Slope",
+          "widget": "switch"
+        },
+        {
+          "param": "Env Amount",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Key Follow",
+          "widget": "knob"
+        },
+        {
+          "param": "Velocity",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Filt Attack",
+          "widget": "fader"
+        },
+        {
+          "param": "Filt Decay",
+          "widget": "fader"
+        },
+        {
+          "param": "Filt Sustain",
+          "widget": "fader"
+        },
+        {
+          "param": "Filt Release",
+          "widget": "fader"
+        },
+        {
+          "param": "Amp Attack",
+          "widget": "fader"
+        },
+        {
+          "param": "Amp Decay",
+          "widget": "fader"
+        },
+        {
+          "param": "Amp Sustain",
+          "widget": "fader"
+        },
+        {
+          "param": "Amp Release",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "PLAY",
+      "background": "bg_play.png",
+      "controls": [
+        {
+          "param": "Mode",
+          "widget": "switch"
+        },
+        {
+          "param": "Portamento",
+          "widget": "knob"
+        },
+        {
+          "param": "Legato",
+          "widget": "switch"
+        },
+        {
+          "param": "Bend Range",
+          "widget": "knob"
+        },
+        {
+          "param": "Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "Stereo Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Wheel>Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "Wheel>Filter",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Shape",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Delay",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>PWM",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Filter",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Amp",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EQ",
+      "controls": [
+        {
+          "param": "EQ On",
+          "widget": "switch"
+        },
+        {
+          "param": "EQ Low Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ Mid Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ High Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ Output",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "EQ Low Gain",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "EQ Mid Gain",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "EQ High Gain",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "EQ Mid Q",
+          "widget": "knob"
+        }
+      ],
+      "background": "bg_eq.png"
+    },
+    {
+      "name": "MOD FX",
+      "controls": [
+        {
+          "param": "Chorus On",
+          "widget": "switch"
+        },
+        {
+          "param": "Chorus Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Intensity",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Mix",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Phaser On",
+          "widget": "switch"
+        },
+        {
+          "param": "Phaser Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Center",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Feedback",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Phaser Stages",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Phaser Mix",
+          "widget": "knob"
+        }
+      ],
+      "background": "bg_modfx.png"
+    },
+    {
+      "name": "DELAY",
+      "controls": [
+        {
+          "param": "Delay On",
+          "widget": "switch"
+        },
+        {
+          "param": "Delay Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Delay Division",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Delay Ratio",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Delay HPF",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Damp",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Reso",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Reso Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Mix",
+          "widget": "knob"
+        }
+      ],
+      "background": "bg_delay.png"
+    }
+  ],
+  "style": {
+    "background": "ff0b090d",
+    "accent": "ffb026ff",
+    "text": "ff39ff14",
+    "muted": "ffd2a6ff"
+  }
+}
