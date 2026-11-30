@@ -6,7 +6,7 @@
 //             -> HPF -> low-pass (12 or 24 dB) -> amp envelope; filter envelope, LFO (with onset delay).
 // Voice modes: Poly (8 voices), Dual (4 notes x 2 detuned voices), Unison (one note on all 8 voices),
 //              Solo (one voice, portamento, optional legato).
-// Master: Volume -> soft clip -> EQ -> Phaser -> Chorus -> Delay (fx_chain.h).
+// Master: Volume -> soft clip. (No built-in effects: they move to a separate multi-effects plugin.)
 // Programs: 105 factory programs (nine banks of 11-12) selectable by Program Change or CC 3.
 //
 // Everything on the audio thread is allocation free.
@@ -19,8 +19,6 @@
 #include "dsp/smoother.h"
 #include "dsp/midi_cc.h"
 #include "dsp/noise.h"
-#include "dsp/tempo.h"
-#include "fx_chain.h"
 
 using namespace mpc::dsp;
 
@@ -136,11 +134,6 @@ public:
         kHpf, kCutoff, kReso, kSlope, kEnvAmt, kKeyFollow, kVelSens,
         kFAttack, kFDecay, kFSustain, kFRelease, kAAttack, kADecay, kASustain, kARelease,
         kLfoShape, kLfoRate, kLfoDelay, kLfoPitch, kLfoPW, kLfoFilter, kLfoAmp, kWheelPitch, kWheelFilter,
-        kFx,   // first effects parameter; see FxIdx
-        kEqOn = kFx, kEqLowFreq, kEqLowGain, kEqMidFreq, kEqMidQ, kEqMidGain, kEqHighFreq, kEqHighGain, kEqOutput,
-        kPhOn, kPhRate, kPhDepth, kPhCenter, kPhFeedback, kPhStages, kPhMix,
-        kChOn, kChSpeed, kChDepth, kChSpread, kChIntensity, kChMix,
-        kDlOn, kDlTime, kDlSync, kDlDiv, kDlRatio, kDlHpf, kDlWidth, kDlFeedback, kDlDamp, kDlReso, kDlResoFreq, kDlMix,
         kNumParams
     };
 
@@ -213,40 +206,6 @@ public:
         addParam(floatParam ("whlpit",  "Wheel>Pitch",  0.0f, 12.0f, 0.5f, "st", 2, 0.5f));
         addParam(floatParam ("whlflt",  "Wheel>Filter", 0.0f, 100.0f, 0.0f, "%", 0));
         // effects (names shared with Sprocket)
-        addParam(boolParam ("eqon",   "EQ On",          false));
-        addParam(logParam  ("eqlf",   "EQ Low Freq",    20.0f, 1000.0f, 200.0f, "Hz", 0));
-        addParam(floatParam("eqlg",   "EQ Low Gain",    -15.0f, 15.0f, 0.0f, "dB", 1));
-        addParam(logParam  ("eqmf",   "EQ Mid Freq",    40.0f, 16000.0f, 1000.0f, "Hz", 0));
-        addParam(logParam  ("eqmq",   "EQ Mid Q",       0.5f, 10.0f, 1.0f, "", 2));
-        addParam(floatParam("eqmg",   "EQ Mid Gain",    -15.0f, 15.0f, 0.0f, "dB", 1));
-        addParam(logParam  ("eqhf",   "EQ High Freq",   2000.0f, 20000.0f, 6000.0f, "Hz", 0));
-        addParam(floatParam("eqhg",   "EQ High Gain",   -15.0f, 15.0f, 0.0f, "dB", 1));
-        addParam(floatParam("eqout",  "EQ Output",      -20.0f, 20.0f, 0.0f, "dB", 1));
-        addParam(boolParam ("phon",   "Phaser On",      false));
-        addParam(logParam  ("phrate", "Phaser Rate",    0.05f, 5.0f, 0.5f, "Hz", 2));
-        addParam(floatParam("phdep",  "Phaser Depth",   0.0f, 100.0f, 70.0f, "%", 0));
-        addParam(logParam  ("phctr",  "Phaser Center",  100.0f, 5000.0f, 800.0f, "Hz", 0));
-        addParam(floatParam("phfb",   "Phaser Feedback",-90.0f, 90.0f, 40.0f, "%", 0));
-        addParam(choiceParam("phstg", "Phaser Stages",  {"2", "4", "6", "8", "12"}, 1));
-        addParam(floatParam("phmix",  "Phaser Mix",     0.0f, 100.0f, 50.0f, "%", 0));
-        addParam(boolParam ("chon",   "Chorus On",      false));
-        addParam(logParam  ("chspd",  "Chorus Speed",   0.1f, 1.0f, 0.4f, "Hz", 2));
-        addParam(floatParam("chdep",  "Chorus Depth",   0.0f, 100.0f, 50.0f, "%", 0));
-        addParam(floatParam("chspr",  "Chorus Spread",  0.0f, 100.0f, 60.0f, "%", 0));
-        addParam(floatParam("chint",  "Chorus Intensity", 0.0f, 100.0f, 35.0f, "%", 0));
-        addParam(floatParam("chmix",  "Chorus Mix",     0.0f, 100.0f, 50.0f, "%", 0));
-        addParam(boolParam ("dlon",   "Delay On",       false));
-        addParam(logParam  ("dltime", "Delay Time",     1.0f, 2000.0f, 350.0f, "ms", 0));
-        addParam(boolParam ("dlsync", "Delay Sync",     false));
-        addParam(choiceParam("dldiv", "Delay Division", divisionNames(), kDivisionEighth));
-        addParam(floatParam("dlratio","Delay Ratio",    -50.0f, 50.0f, 0.0f, "%", 0));
-        addParam(logParam  ("dlhpf",  "Delay HPF",      20.0f, 1000.0f, 100.0f, "Hz", 0));
-        addParam(floatParam("dlwid",  "Delay Width",    0.0f, 100.0f, 50.0f, "%", 0));
-        addParam(floatParam("dlfb",   "Delay Feedback", 0.0f, 100.0f, 35.0f, "%", 0));
-        addParam(logParam  ("dldamp", "Delay Damp",     1000.0f, 20000.0f, 8000.0f, "Hz", 0));
-        addParam(floatParam("dlreso", "Delay Reso",     0.0f, 100.0f, 0.0f, "%", 0));
-        addParam(logParam  ("dlrf",   "Delay Reso Freq",100.0f, 10000.0f, 1000.0f, "Hz", 0));
-        addParam(floatParam("dlmix",  "Delay Mix",      0.0f, 100.0f, 30.0f, "%", 0));
 
         if (numParams() != kNumParams) mpc::log("Pluto: parameter count mismatch (%d vs %d)", numParams(), (int)kNumParams);
 
@@ -273,7 +232,6 @@ public:
         controllers_.prepare(sampleRate, 10.0f);
         volume_.setTime(10.0f, sampleRate);
         volume_.snap(dbToGain(get(kVolume)));
-        fx_.prepare(sampleRate);
     }
 
     void reset() override
@@ -284,7 +242,6 @@ public:
         lfo_.reset(); controllers_.reset();
         volume_.snap(dbToGain(get(kVolume)));
         lastMode_ = -1;
-        fx_.reset();
     }
 
     // ----- audio ------------------------------------------------------------
@@ -313,7 +270,6 @@ public:
             L[i] = softClip(L[i] * g);
             R[i] = softClip(R[i] * g);
         }
-        if (R != L) fx_.process(L, R, ctx.numFrames, ctx.transport.bpm, readFx());
     }
 
 private:
@@ -395,21 +351,6 @@ private:
         s_.legato = getBool(kLegato);
     }
 
-    big::FxParams readFx() const
-    {
-        big::FxParams p;
-        p.eqOn = getBool(kEqOn); p.eqLowF = get(kEqLowFreq); p.eqLowG = get(kEqLowGain); p.eqMidF = get(kEqMidFreq);
-        p.eqMidQ = get(kEqMidQ); p.eqMidG = get(kEqMidGain); p.eqHighF = get(kEqHighFreq); p.eqHighG = get(kEqHighGain); p.eqOut = get(kEqOutput);
-        static const int stg[5] = {2, 4, 6, 8, 12};
-        p.phOn = getBool(kPhOn); p.phRate = get(kPhRate); p.phDepth = get(kPhDepth) * 0.01f; p.phCenter = get(kPhCenter);
-        p.phFb = get(kPhFeedback) * 0.01f; p.phStages = stg[clamp(getInt(kPhStages), 0, 4)]; p.phMix = get(kPhMix) * 0.01f;
-        p.chOn = getBool(kChOn); p.chSpeed = get(kChSpeed); p.chDepth = get(kChDepth) * 0.01f; p.chSpread = get(kChSpread) * 0.01f;
-        p.chInt = get(kChIntensity) * 0.01f; p.chMix = get(kChMix) * 0.01f;
-        p.dlOn = getBool(kDlOn); p.dlSync = getBool(kDlSync); p.dlTimeMs = get(kDlTime); p.dlDiv = getInt(kDlDiv);
-        p.dlRatio = get(kDlRatio) * 0.01f; p.dlHpf = get(kDlHpf); p.dlWidth = get(kDlWidth) * 0.01f; p.dlFb = get(kDlFeedback) * 0.01f;
-        p.dlDamp = get(kDlDamp); p.dlReso = get(kDlReso) * 0.01f; p.dlResoF = get(kDlResoFreq); p.dlMix = get(kDlMix) * 0.01f;
-        return p;
-    }
 
     // ----- MIDI -------------------------------------------------------------
     void handleMidi(const mpc::MidiEvent& ev)
@@ -650,7 +591,6 @@ private:
     MidiControllers controllers_;
     Smoother volume_;
     float lfoBuf_[kChunk] = {0};
-    big::FxChain fx_;
     mpc::ProcessContext* ctx_ = nullptr;
 };
 

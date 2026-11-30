@@ -8,21 +8,9 @@ A Jupiter-8-style polyphonic synthesizer for Akai MPC standalone (MPC OS 3.10.1+
 ## Screens (approximate previews)
 These are mock-ups rendered from the real skin graphics with sample values; the plugin runs on the MPC touchscreen (1280x628).
 
-**DELAY**
-
-![Pluto DELAY](docs/previews/pluto-delay.jpg)
-
-**EQ**
-
-![Pluto EQ](docs/previews/pluto-eq.jpg)
-
 **FILTER**
 
 ![Pluto FILTER](docs/previews/pluto-filter.jpg)
-
-**MOD FX**
-
-![Pluto MOD FX](docs/previews/pluto-mod-fx.jpg)
 
 **OSC**
 
@@ -38,10 +26,9 @@ These are mock-ups rendered from the real skin graphics with sample values; the 
 - 2 oscillators per voice (Tri / Saw / Pulse / Square, 32'-2'), PWM, hard **Sync**, **Cross Mod**, Osc2 fine tune (+-1200 ct), noise, Env>Pitch (both oscillators or Osc2 only).
 - HPF plus resonant low-pass filter (12 or 24 dB), key follow, velocity, filter envelope and amp ADSR.
 - LFO (Tri/Saw/Square/Random) with onset delay, routed to pitch, PWM, filter and amp; mod wheel to pitch/filter; pitch bend range.
-- Effects (EQ, Phaser, Chorus, Delay), all off by default except where a preset turns them on.
 
 ## Pages (MPC function keys)
-OSC, FILTER (filter + both envelopes), PLAY (mode, voices, LFO, wheel), EQ, MOD FX (chorus + phaser), DELAY.
+OSC, FILTER (filter + both envelopes), PLAY (mode, voices, LFO, wheel).
 
 ## Presets (105, 9 banks)
 Select with MIDI Program Change (0-104), or CC 3 (value 0-104) as a fallback. Names are descriptive of the classic sounds this style is known for.
@@ -55,6 +42,11 @@ Glide is a 0-10 knob (4 is about 0.2 s); no preset goes above 4. Solo patches us
 - **Motion** (71-81, 11): Sample & Hold, Auto Sweeper, Pulse Motion, Rise FX, Noise Wind, Sync Sweep, Phase Motion, Trem Pad, Random Arp Pad, Slow Wash, Arp Pluck
 - **Brass** (82-93, 12): Jupiter Brass, Bright Brass, Soft Brass, Brass Section, Brass Stab, Fanfare, Mellow Horn, Slow Swell Brass, Synth Brass 2, Dark Brass, Unison Brass, Pulse Brass
 - **Pluck** (94-104, 11): Arp Pluck 2, Synth Pluck, Pizzicato, Harp, Kalimba, Muted Pluck, Stab Pluck, Pulse Pluck, Wood Pluck, Delay Pluck, Sync Pluck
+
+## 2.0.0 - engine update, effects removed
+
+- Effects (EQ, Phaser, Chorus, Delay) removed; they will return as a separate multi-effects plugin. Parameter numbering changed, so projects saved with 1.x need their automation re-assigned.
+- No other sound changes: the synth engine is as in 1.3.0. Presets that used effects now sound dry, so their levels may differ slightly.
 
 ## 1.3.0 - new front panel
 
@@ -73,6 +65,6 @@ This folder is a plugin project for the [MPC Plugin Builder SDK](https://github.
     python3 tools/validate.py plugins/Pluto
     python3 tools/package.py plugins/Pluto
 
-- `releases/` holds the last packaged build (pluto-1.2.0-mpc.zip).
+- `releases/` holds the last packaged build (see the release zips).
 - `presets/` has the preset specs and generator scripts. `gen_presets.py` writes `src/presets.inc`. The measure/sweep scripts in `presets/tests/` normalise and check preset loudness with a scripted host (paths inside are for the original workspace).
 - `tools/art2/` and `tools/gen/` generate the skins and page backgrounds. The logo is in `branding/` and the fonts are in `tools/fonts/`; some scripts still point at absolute paths from the original workspace, so adjust those if you re-run them.
