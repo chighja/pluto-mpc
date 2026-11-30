@@ -3,29 +3,34 @@ from common import *
 X0,X1=64,1215
 BANDS=[17,174,324,475]      # centre y of label band above row r (0 = header)
 LABELS={
+ "Overtime":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSC 2 MOD / DRIFT","VOICE"],
+             "FILTER ENV":["FILTER","FILTER ENVELOPE","AMP ENVELOPE","KEYBOARD / OUTPUT"],
+             "LFO MOD":["LFO","LFO DESTINATIONS","MOD WHEEL",""],
+             "CHORUS DELAY":["CHORUS","CHORUS MIX","DELAY","DELAY LEVELS"],
+             "REVERB":["REVERB","SHIMMER","OUTPUT",""]},
  "MicroKLONE":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","MIXER / DRIVE","VOICE"],
                "FILTER":["FILTER","FILTER EG (EG1)","AMP EG (EG2)","KEYBOARD / UNISON"],
-               "MOD":["LFO 1","LFO 1 SYNC / LFO 2","ARPEGGIATOR","ARP / WHEEL"],
+               "ARP LFO":["ARPEGGIATOR","ARP TIMING / WHEEL","LFO 1","LFO 1 DIV / LFO 2"],
                "PATCH":["VIRTUAL PATCH 1","VIRTUAL PATCH 2","VIRTUAL PATCH 3","PATCH 4 / BEND"],
-               "EQ CHORUS":["EQUALIZER","EQ LEVELS","CHORUS","CHORUS / EQ Q"],
-               "PHASE DELAY":["PHASER","PHASER / MIX","DELAY","DELAY LEVELS"]},
+               "EQ MODFX":["EQUALIZER","EQ LEVELS","MOD FX (ONE AT A TIME)","MOD FX"],
+               "DELAY VERB":["DELAY","DELAY LEVELS","REVERB","REVERB / SHIMMER"]},
  "Sprocket":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSCILLATOR 3","MIXER"],
              "FILTER":["FILTER","FILTER ENVELOPE","AMP ENVELOPE",""],
              "PLAY":["VOICE","CONTROLLERS","LFO",""],
              "EQ":["EQUALIZER","LEVELS","MID BAND",""],
-             "MOD FX":["CHORUS","","PHASER",""],
+             "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"],
              "DELAY":["DELAY","STEREO / FEEDBACK","FILTER / MIX",""]},
  "Pluto":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSC 2 MOD","PITCH ENV / OUTPUT"],
           "FILTER":["FILTER","FILTER MOD","FILTER ENVELOPE","AMP ENVELOPE"],
           "PLAY":["VOICE","STEREO / WHEEL","LFO","LFO DEPTH"],
           "EQ":["EQUALIZER","LEVELS","MID BAND",""],
-          "MOD FX":["CHORUS","","PHASER",""],
+          "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"],
           "DELAY":["DELAY","STEREO / FEEDBACK","FILTER / MIX",""]},
  "Druid":{"OSC":["OSCILLATOR A","OSCILLATOR B","OSCILLATOR B TUNING","GLOBAL"],
           "FILTER":["FILTER","FILTER ENVELOPE","AMP ENVELOPE","DYNAMICS"],
           "MOD":["POLY-MOD","POLY-MOD / LFO","WHEEL-MOD","WHEEL-MOD DESTINATIONS"],
           "PLAY EQ":["PLAY","UNISON / STEREO","EQUALIZER","EQ LEVELS"],
-          "MOD FX":["CHORUS","","PHASER",""],
+          "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"],
           "DELAY":["DELAY","STEREO / FEEDBACK","FILTER / MIX",""]},
 }
 def aline(bg,xy,fill,width=1):
@@ -179,5 +184,33 @@ def micro_page(labels,used):
     for xx in (WW+2,W-WW-4): d.rectangle((xx,0,xx+1,H),fill=(10,10,12,255))
     side_badge(bg,"MICROKLONE",F,ORN2,(120,122,130),(20,21,24),ORN,12,0.2)
     return bg
-PAGE_FN={"Sprocket":sprocket_page,"Pluto":pluto_page,"Druid":druid_page,"MicroKLONE":micro_page}
+# ---------------- Overtime: black panel, blue pinstripes, cream lettering, walnut cheeks ----------------
+OBB=(34,92,168); OBB2=(84,150,230); CRM=(236,230,214)
+def overtime_page(labels,used):
+    bg=vgrad(W,H,(20,21,25),(10,11,14))
+    d=ImageDraw.Draw(bg)
+    for r in range(4):
+        if not used[r]: continue
+        y=SLOT_Y[r]; x0,x1,y0,y1=X0-7,X1+7,y-5,y+SLOT_H+5
+        d.rectangle((x0,y0,x1,y1),fill=(16,17,21,255),outline=(44,60,86,255))
+        aline(bg,(x0+1,y0+1,x1-1,y0+1),(255,255,255,18))
+        d.rectangle((x0,y1-3,x1,y1-2),fill=OBB+(255,)); d.rectangle((x0,y1,x1,y1),fill=OBB2+(255,))
+    lg=logo_img(CRM); paste(bg,lg,X1-lg.width,3)
+    F="exo-2-800-normal.ttf"; d=ImageDraw.Draw(bg)
+    for b in range(4):
+        cy=BANDS[b]; lab=labels[b]; xend=(X1-lg.width-18) if b==0 else X1
+        if not lab:
+            d.line((X0,cy,xend,cy),fill=OBB+(255,),width=2); continue
+        t=text_img(lab,F,11,CRM,0.16); ty=cy-t.height//2 if b else 15
+        paste(bg,t,X0,ty)
+        lx=X0+t.width+14; ly=ty+t.height//2
+        d.rectangle((lx,ly-3,xend-6,ly-2),fill=OBB+(255,)); d.rectangle((lx,ly+1,xend-6,ly+1),fill=OBB2+(255,))
+    WW=44
+    L=wood(WW,H,5,(48,28,14),(128,82,44),contrast=1.1); R=wood(WW,H,13,(48,28,14),(128,82,44),flip=True,contrast=1.1)
+    paste(bg,L,0,0); paste(bg,R,W-WW,0); d=ImageDraw.Draw(bg)
+    for xx in (WW,W-WW-2): d.rectangle((xx,0,xx+1,H),fill=(8,8,10,255))
+    for xx in (WW+2,W-WW-4): d.rectangle((xx,0,xx+1,H),fill=OBB+(255,))
+    side_badge(bg,"OVERTIME",F,CRM,OBB2,(10,11,14),OBB,13,0.22)
+    return bg
+PAGE_FN={"Overtime":overtime_page,"Sprocket":sprocket_page,"Pluto":pluto_page,"Druid":druid_page,"MicroKLONE":micro_page}
 

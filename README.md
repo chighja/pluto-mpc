@@ -56,6 +56,10 @@ Glide is a 0-10 knob (4 is about 0.2 s); no preset goes above 4. Solo patches us
 - **Brass** (82-93, 12): Jupiter Brass, Bright Brass, Soft Brass, Brass Section, Brass Stab, Fanfare, Mellow Horn, Slow Swell Brass, Synth Brass 2, Dark Brass, Unison Brass, Pulse Brass
 - **Pluck** (94-104, 11): Arp Pluck 2, Synth Pluck, Pizzicato, Harp, Kalimba, Muted Pluck, Stab Pluck, Pulse Pluck, Wood Pluck, Delay Pluck, Sync Pluck
 
+## 1.3.0 - new front panel
+
+Redesigned screens: flat violet-black cards with thin neon arc knobs and mint accents. Same sound and parameters as the previous version.
+
 ## Install
 Copy the `BIG1990 - VST - Pluto` folder into a folder named `VST2 Plugins` on your MPC drive (see INSTALL.txt in the zip).
 
