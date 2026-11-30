@@ -57,7 +57,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -154,7 +154,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -216,7 +216,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -253,7 +253,7 @@
                                                 "style": "Regular",
                                                 "height": 20.0
                                             },
-                                            "colour": "ff9a8fc0",
+                                            "colour": "ffa8a8b0",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -329,7 +329,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -391,7 +391,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -428,7 +428,7 @@
                                                 "style": "Regular",
                                                 "height": 20.0
                                             },
-                                            "colour": "ff9a8fc0",
+                                            "colour": "ffa8a8b0",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -504,7 +504,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -567,7 +567,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -604,7 +604,7 @@
                                                 "style": "Regular",
                                                 "height": 20.0
                                             },
-                                            "colour": "ff9a8fc0",
+                                            "colour": "ffa8a8b0",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -680,7 +680,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -742,7 +742,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -779,7 +779,7 @@
                                                 "style": "Regular",
                                                 "height": 20.0
                                             },
-                                            "colour": "ff9a8fc0",
+                                            "colour": "ffa8a8b0",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -848,7 +848,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -911,7 +911,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -980,7 +980,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -1014,7 +1014,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -1141,7 +1141,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -1175,7 +1175,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -1302,7 +1302,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -1336,7 +1336,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -1521,7 +1521,7 @@
                                     "data": {
                                         "version": 1,
                                         "backgroundColour": "19ffffff",
-                                        "outlineColour": "ff39ff14",
+                                        "outlineColour": "ffff8c28",
                                         "backgroundInset": 4.0,
                                         "outlineThickness": 1.0
                                     }
@@ -1555,7 +1555,7 @@
                                                 "style": "Regular",
                                                 "height": 22.0
                                             },
-                                            "colour": "ffe9e4f7",
+                                            "colour": "fff0f0f2",
                                             "justification": "horizontallyCentred",
                                             "case": "Original"
                                         },
@@ -1704,12 +1704,12 @@
                             "version": 1,
                             "focussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             },
                             "unfocussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             }
                         },
@@ -1766,12 +1766,12 @@
                             "version": 1,
                             "focussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             },
                             "unfocussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             }
                         },
@@ -1828,12 +1828,12 @@
                             "version": 1,
                             "focussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             },
                             "unfocussed": {
                                 "version": 1,
-                                "colour": "ff0b0814",
+                                "colour": "ff26262a",
                                 "image": ""
                             }
                         },
@@ -1964,6 +1964,30 @@
                     "Square",
                     "Random"
                 ]
+            },
+            {
+                "key": "Parameter 45",
+                "value": [
+                    "Off",
+                    "On"
+                ]
+            },
+            {
+                "key": "Parameter 50",
+                "value": [
+                    "2",
+                    "4",
+                    "6",
+                    "8",
+                    "12"
+                ]
+            },
+            {
+                "key": "Parameter 52",
+                "value": [
+                    "Off",
+                    "On"
+                ]
             }
         ],
         "info": {
@@ -1983,12 +2007,12 @@
                         "version": 1,
                         "focussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_osc.png"
                         },
                         "unfocussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_osc.png"
                         }
                     },
@@ -2451,12 +2475,12 @@
                         "version": 1,
                         "focussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_filter.png"
                         },
                         "unfocussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_filter.png"
                         }
                     },
@@ -2919,12 +2943,12 @@
                         "version": 1,
                         "focussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_play.png"
                         },
                         "unfocussed": {
                             "version": 1,
-                            "colour": "ff0b0814",
+                            "colour": "ff26262a",
                             "image": "bg_play.png"
                         }
                     },
@@ -3371,6 +3395,416 @@
                 "qlinkBoundsData": [
                     "66 42 556 242",
                     "658 42 556 242",
+                    "66 350 556 242",
+                    "658 350 420 242"
+                ]
+            },
+            {
+                "version": 1,
+                "tabName": "MOD FX",
+                "fnKeyIndex": 3,
+                "fnKeySubIndex": 0,
+                "componentDefinition": {
+                    "version": 2,
+                    "actions": [],
+                    "backgroundData": {
+                        "version": 1,
+                        "focussed": {
+                            "version": 1,
+                            "colour": "ff26262a",
+                            "image": "bg_modfx.png"
+                        },
+                        "unfocussed": {
+                            "version": 1,
+                            "colour": "ff26262a",
+                            "image": "bg_modfx.png"
+                        }
+                    },
+                    "ignoreMousePresses": false,
+                    "disableCoarseDataWheel": false,
+                    "componentsData": [
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus On",
+                                "type": "toggle",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 52"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "72 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus Speed",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 53"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "208 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus Depth",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 54"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "344 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus Spread",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 55"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "480 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus Intensity",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 56"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "664 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Chorus Mix",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 57"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "800 48 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser On",
+                                "type": "toggle",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 45"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "72 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Rate",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 46"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "208 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Depth",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 47"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "344 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Center",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 48"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "480 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Feedback",
+                                "type": "knobBi",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 49"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "664 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Stages",
+                                "type": "knobUniMenu",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 50"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "800 356 136 230"
+                            }
+                        },
+                        {
+                            "version": 2,
+                            "componentData": {
+                                "version": 1,
+                                "name": "Phaser Mix",
+                                "type": "knobUni",
+                                "data": {
+                                    "version": 1,
+                                    "handleName": "Data"
+                                }
+                            },
+                            "handle remapping": {
+                                "version": 1,
+                                "map": [
+                                    {
+                                        "key": "Data",
+                                        "value": "Parameter 51"
+                                    }
+                                ]
+                            },
+                            "bounds": {
+                                "version": 1,
+                                "acceptsHWFocus": "Yes",
+                                "showWhenDataModelInvalid": "Hide",
+                                "whenVisible": "Always",
+                                "boundsType": "Absolute",
+                                "bounds": "936 356 136 230"
+                            }
+                        }
+                    ]
+                },
+                "qlinkBoundsData": [
+                    "66 42 556 242",
+                    "658 42 284 242",
                     "66 350 556 242",
                     "658 350 420 242"
                 ]

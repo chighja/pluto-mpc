@@ -1,7 +1,7 @@
 {
   "kit": {
-    "theme": "violet",
-    "accent": "ffb026ff"
+    "theme": "amber",
+    "accent": "ffff8c28"
   },
   "qlinkGroups": "rows",
   "pages": [
@@ -218,12 +218,81 @@
           "widget": "empty"
         }
       ]
+    },
+    {
+      "name": "MOD FX",
+      "controls": [
+        {
+          "param": "Chorus On",
+          "widget": "switch"
+        },
+        {
+          "param": "Chorus Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Intensity",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Mix",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Phaser On",
+          "widget": "switch"
+        },
+        {
+          "param": "Phaser Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Center",
+          "widget": "knob"
+        },
+        {
+          "param": "Phaser Feedback",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Phaser Stages",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Phaser Mix",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        }
+      ],
+      "background": "bg_modfx.png"
     }
   ],
   "style": {
-    "background": "ff0b0814",
-    "accent": "ff39ff14",
-    "text": "ffe9e4f7",
-    "muted": "ff9a8fc0"
+    "background": "ff26262a",
+    "accent": "ffff8c28",
+    "text": "fff0f0f2",
+    "muted": "ffa8a8b0"
   }
 }

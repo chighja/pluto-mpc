@@ -5,7 +5,8 @@ BANDS=[17,174,324,475]      # centre y of label band above row r (0 = header)
 LABELS={
  "Overtime":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSC 2 MOD / DRIFT","VOICE"],
              "FILTER ENV":["FILTER","FILTER ENVELOPE","AMP ENVELOPE","KEYBOARD / OUTPUT"],
-             "LFO MOD":["LFO","LFO DESTINATIONS","WHEEL / VELOCITY / MODE",""]},
+             "LFO MOD":["LFO","LFO DESTINATIONS","WHEEL / VELOCITY / MODE",""],
+             "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"]},
  "MicroKLONE":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","MIXER / DRIVE","VOICE"],
                "FILTER":["FILTER","FILTER EG (EG1)","AMP EG (EG2)","KEYBOARD / UNISON"],
                "ARP LFO":["ARPEGGIATOR","ARP TIMING / WHEEL","LFO 1","LFO 1 DIV / LFO 2"],
@@ -14,14 +15,17 @@ LABELS={
                "DELAY VERB":["DELAY","DELAY LEVELS","REVERB","REVERB / SHIMMER"]},
  "Sprocket":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSCILLATOR 3","MIXER"],
              "FILTER":["FILTER","FILTER ENVELOPE","AMP ENVELOPE","DYNAMICS / NOISE"],
-             "PLAY":["VOICE","CONTROLLERS","LFO",""]},
+             "PLAY":["VOICE","CONTROLLERS","LFO",""],
+             "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"]},
  "Pluto":{"OSC":["OSCILLATOR 1","OSCILLATOR 2","OSC 2 MOD","PITCH ENV / OUTPUT"],
           "FILTER":["FILTER","FILTER MOD","FILTER ENVELOPE","AMP ENVELOPE"],
-          "PLAY":["VOICE","STEREO / WHEEL","LFO","LFO DEPTH"]},
+          "PLAY":["VOICE","STEREO / WHEEL","LFO","LFO DEPTH"],
+             "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"]},
  "Druid":{"OSC":["OSCILLATOR A","OSCILLATOR B","OSCILLATOR B TUNING","GLOBAL"],
           "FILTER":["FILTER","FILTER ENVELOPE","AMP ENVELOPE","DYNAMICS / MODE"],
           "MOD":["POLY-MOD","POLY-MOD / LFO","WHEEL-MOD","WHEEL-MOD DESTINATIONS"],
-          "PLAY":["PLAY","UNISON / STEREO","",""]},
+          "PLAY":["PLAY","UNISON / STEREO","",""],
+             "MOD FX":["CHORUS","CHORUS MIX","PHASER","PHASER MIX"]},
 }
 def aline(bg,xy,fill,width=1):
     ov=Image.new("RGBA",bg.size,(0,0,0,0)); ImageDraw.Draw(ov).line(xy,fill=fill,width=width); bg.alpha_composite(ov)

@@ -20,6 +20,10 @@ These are mock-ups rendered from the real skin graphics with sample values; the 
 
 ![Pluto PLAY](docs/previews/pluto-play.jpg)
 
+**MOD FX**
+
+![Pluto MOD FX](docs/previews/pluto-mod-fx.jpg)
+
 
 ## Sound engine
 - 8 voices; modes: **Poly** (8x1), **Dual** (4x2 stacked), **Unison** (1x8), **Solo** (mono, last-note priority, portamento, legato).
@@ -28,7 +32,7 @@ These are mock-ups rendered from the real skin graphics with sample values; the 
 - LFO (Tri/Saw/Square/Random) with onset delay, routed to pitch, PWM, filter and amp; mod wheel to pitch/filter; pitch bend range.
 
 ## Pages (MPC function keys)
-OSC, FILTER (filter + both envelopes), PLAY (mode, voices, LFO, wheel).
+OSC, FILTER (filter + both envelopes), PLAY (mode, voices, LFO, wheel), MOD FX (chorus, phaser).
 
 ## Presets (105, 9 banks)
 Select with MIDI Program Change (0-104), or CC 3 (value 0-104) as a fallback. Names are descriptive of the classic sounds this style is known for.
@@ -42,6 +46,13 @@ Glide is a 0-10 knob (4 is about 0.2 s); no preset goes above 4. Solo patches us
 - **Motion** (71-81, 11): Sample & Hold, Auto Sweeper, Pulse Motion, Rise FX, Noise Wind, Sync Sweep, Phase Motion, Trem Pad, Random Arp Pad, Slow Wash, Arp Pluck
 - **Brass** (82-93, 12): Jupiter Brass, Bright Brass, Soft Brass, Brass Section, Brass Stab, Fanfare, Mellow Horn, Slow Swell Brass, Synth Brass 2, Dark Brass, Unison Brass, Pulse Brass
 - **Pluck** (94-104, 11): Arp Pluck 2, Synth Pluck, Pizzicato, Harp, Kalimba, Muted Pluck, Stab Pluck, Pulse Pluck, Wood Pluck, Delay Pluck, Sync Pluck
+
+## 2.1.0 - Chorus and Phaser back, cleaner chords, Jupiter look
+
+- New **MOD FX** page: Chorus and Phaser are back. Both default to off, and the programs that used them have them switched on again. EQ and Delay stay removed for the future multi-effects plugin. The new controls are added at the end of the parameter list, so 2.0.0 automation keeps working.
+- **Chords no longer get hot or crispy.** Eight voices with the filter open used to sum far past clipping and slam the output soft clipper. A smooth bus limiter now sits ahead of it, and all 105 programs are re-levelled.
+- Volume now goes up to +24 dB (was +6 dB).
+- New front panel in the style of a Roland Jupiter-8: charcoal panel, wood end cheeks, white legends with coloured section rules, black knobs with a white pointer, slim slider caps and red LED buttons.
 
 ## 2.0.0 - engine update, effects removed
 

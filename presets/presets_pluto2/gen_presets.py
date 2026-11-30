@@ -1,4 +1,4 @@
-import json, os, sys
+import json, os, sys, re
 sys.path.insert(0,os.path.dirname(__file__))
 from spec2 import BANKS
 VOLF=os.path.join(os.path.dirname(__file__),"volumes.json")
@@ -9,7 +9,7 @@ for bi,(bank,items) in enumerate(BANKS):
     for si,(name,d) in enumerate(items):
         idx=sum(len(b[1]) for b in BANKS[:bi])+si
         full=f"{bank} {si+1:02d} {name}"
-        d=dict(d)
+        d={k:v for k,v in d.items() if not re.match(r'k(Eq|Dl|Rv)[A-Z]',k)}  # FXKEY: Eq/Delay/Reverb removed (Phaser+Chorus kept)
         if str(idx) in vols: d['kVolume']=vols[str(idx)]
         pairs=", ".join("{%s, %sf}"%(k,repr(float(v))) for k,v in d.items())
         lines.append(f'        program("{full}", {{{pairs}}});')
