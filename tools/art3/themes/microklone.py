@@ -58,7 +58,7 @@ def bg(titles, used, kinds):
     b = brushed(W, H, (27, 28, 31), 3, 6); d = ImageDraw.Draw(b)
     for r in range(4):
         px, py, pw, ph = panel_rect(r)
-        if not used[r]: logo_panel(b, panel_rect(r), ORA, 48, 80); continue
+        if not used[r]: continue
         body = vgrad(pw, ph, (36, 37, 41), (28, 29, 32)); m = Image.new("L", body.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pw - 1, ph - 1), radius=8, fill=255); body.putalpha(m); b.alpha_composite(body, (px, py)); d = ImageDraw.Draw(b)
         d.rounded_rectangle((px, py, px + pw - 1, py + ph - 1), radius=8, outline=(64, 66, 74, 255), width=1)
         d.rounded_rectangle((px, py, px + pw - 1, py + 28), radius=8, fill=ORA + (255,)); d.rectangle((px, py + 14, px + pw - 1, py + 28), fill=ORA + (255,))
@@ -75,3 +75,7 @@ def bg(titles, used, kinds):
         d.rectangle((xx + (42 if xx == 0 else 0), 0, xx + (43 if xx == 0 else 1), H), fill=(20, 20, 22, 255))
     side_badge(b, "MICROKLONE", EXO, ORA, (255, 150, 60), (14, 14, 16), ORA, 12, 0.2)
     return b
+
+_bg0 = bg
+def bg(titles, used, kinds):
+    b = _bg0(titles, used, kinds).convert('RGBA'); small_logo(b, used, (22, 10, 2), 14, None); return b

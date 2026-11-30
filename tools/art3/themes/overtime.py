@@ -11,5 +11,9 @@ def seg(state, label): return pro.seg_v(state, label)
 def bg(titles, used, kinds):
     b = pro.panel_bg(titles, used)
     for r in range(4):
-        if not used[r]: logo_panel(b, panel_rect(r), (236, 230, 214))
+        pass
     return b
+
+_bg0 = bg
+def bg(titles, used, kinds):
+    b = _bg0(titles, used, kinds).convert('RGBA'); small_logo(b, used, (236, 230, 214), 11, (20, 21, 25)); return b

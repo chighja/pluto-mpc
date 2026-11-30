@@ -41,3 +41,10 @@ def knob_frames(static_fn, dynamic_fn, frames=FRAMES, size=KNOB):
 def logo_panel(bg, rect, color, height=46, alpha=90):
     lg = logo_img(color, height); a = lg.split()[3].point(lambda v: v * alpha // 255); lg.putalpha(a)
     x, y, w, h = rect; paste(bg, lg, x + (w - lg.width) // 2, y + (h - lg.height) // 2)
+def small_logo(bg, used, color, yc, back=None, height=16, pad=14):
+    """Small BIG1990 wordmark at the right end of the header row of the first used panel in the top-right slot."""
+    r = 1 if used[1] else (0 if used[0] else 2)
+    px, py, pw, ph = panel_rect(r); lg = logo_img(color, height)
+    x, y = px + pw - pad - lg.width, py + yc - lg.height // 2
+    if back: ImageDraw.Draw(bg).rectangle((x - 8, y - 3, x + lg.width + 8, y + lg.height + 3), fill=tuple(back) + (255,))
+    paste(bg, lg, x, y)

@@ -76,7 +76,7 @@ def bg(titles, used, kinds):
     d = ImageDraw.Draw(b)
     for r in range(4):
         px, py, pw, ph = panel_rect(r)
-        if not used[r]: logo_panel(b, panel_rect(r), (200, 170, 130), 52, 110); continue
+        if not used[r]: continue
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((px + 3, py + 15, px + pw + 3, py + ph + 5), radius=18, fill=(60, 30, 20, 60)); b.alpha_composite(sh.filter(ImageFilter.GaussianBlur(3)))
         d = ImageDraw.Draw(b)
         d.rounded_rectangle((px, py + 8, px + pw, py + ph), radius=18, fill=PAPER + (255,), outline=INK + (255,), width=3)
@@ -90,3 +90,7 @@ def bg(titles, used, kinds):
         d.rectangle((6 + k * 11, 0, 14 + k * 11, H), fill=col + (255,)); d.rectangle((W - 38 + k * 11, 0, W - 30 + k * 11, H), fill=col + (255,))
     lg = None
     return b
+
+_bg0 = bg
+def bg(titles, used, kinds):
+    b = _bg0(titles, used, kinds).convert('RGBA'); small_logo(b, used, (58, 30, 20), 8, (255, 250, 232)); return b

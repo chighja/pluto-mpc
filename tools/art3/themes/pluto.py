@@ -59,7 +59,7 @@ def bg(titles, used, kinds):
     b = vgrad(W, H, (16, 11, 30), (8, 6, 16)); d = ImageDraw.Draw(b)
     for r in range(4):
         px, py, pw, ph = panel_rect(r)
-        if not used[r]: logo_panel(b, panel_rect(r), (150, 90, 255), 48, 70); continue
+        if not used[r]: continue
         card = vgrad(pw, ph - 6, (28, 21, 48), (18, 14, 32)); m = Image.new("L", card.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pw - 1, ph - 7), radius=16, fill=255)
         card.putalpha(m); b.alpha_composite(card, (px, py + 6)); d = ImageDraw.Draw(b)
         d.rounded_rectangle((px, py + 6, px + pw - 1, py + ph - 1), radius=16, outline=(66, 50, 108, 255), width=1)
@@ -68,3 +68,7 @@ def bg(titles, used, kinds):
         d.line((px + 40 + t.width, py + 24, px + pw - 20, py + 24), fill=(66, 50, 108, 255), width=1)
     for xx in (30, W - 31): d.line((xx, 40, xx, H - 40), fill=(VIO + (150,)), width=2)
     return b
+
+_bg0 = bg
+def bg(titles, used, kinds):
+    b = _bg0(titles, used, kinds).convert('RGBA'); small_logo(b, used, (150, 90, 255), 24, (26, 19, 44)); return b

@@ -63,7 +63,7 @@ def bg(titles, used, kinds):
     b = brushed(W, H, (196, 200, 206), 5, 4); d = ImageDraw.Draw(b)
     for r in range(4):
         px, py, pw, ph = panel_rect(r)
-        if not used[r]: logo_panel(b, panel_rect(r), (14, 40, 92), 50, 110); continue
+        if not used[r]: continue
         d.rectangle((px, py + 10, px + pw, py + ph), outline=INK + (255,), width=2)
         d.line((px + 3, py + 13, px + pw - 3, py + 13), fill=(255, 255, 255, 120))
         t = text_img(titles[r], EXO, 12.5, INK, 0.2); tw = t.width + 30; tx = px + 22
@@ -75,3 +75,7 @@ def bg(titles, used, kinds):
         for yy in (30, H - 30): d.ellipse((xx + 15, yy - 6, xx + 27, yy + 6), fill=(120, 124, 134, 255), outline=(20, 22, 26, 255)); d.line((xx + 17, yy + 3, xx + 25, yy - 3), fill=(30, 32, 38, 255), width=2)
     side_badge(b, "DRUID", EXO, (230, 236, 246), (160, 170, 190), (14, 40, 92), BLUE, 13, 0.24)
     return b
+
+_bg0 = bg
+def bg(titles, used, kinds):
+    b = _bg0(titles, used, kinds).convert('RGBA'); small_logo(b, used, (16, 20, 31), 11, (196, 200, 206)); return b
