@@ -47,6 +47,8 @@ Glide is a 0-10 knob (4 is about 0.2 s); no preset goes above 4. Solo patches us
 - **Brass** (82-93, 12): Jupiter Brass, Bright Brass, Soft Brass, Brass Section, Brass Stab, Fanfare, Mellow Horn, Slow Swell Brass, Synth Brass 2, Dark Brass, Unison Brass, Pulse Brass
 - **Pluck** (94-104, 11): Arp Pluck 2, Synth Pluck, Pizzicato, Harp, Kalimba, Muted Pluck, Stab Pluck, Pulse Pluck, Wood Pluck, Delay Pluck, Sync Pluck
 
+## 2.1.1 - "PLUTO" name badge on the front panel (sound unchanged)
+
 ## 2.1.0 - Chorus and Phaser back, cleaner chords, Jupiter look
 
 - New **MOD FX** page: Chorus and Phaser are back. Both default to off, and the programs that used them have them switched on again. EQ and Delay stay removed for the future multi-effects plugin. The new controls are added at the end of the parameter list, so 2.0.0 automation keeps working.
