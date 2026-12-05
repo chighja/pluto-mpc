@@ -13,7 +13,7 @@
   "brass"
  ],
  "license": "MIT",
- "summary": "Jupiter-8-style 8-voice analog polysynth with HPF, 12/24 dB low-pass, Poly/Dual/Unison/Solo modes and 105 original presets in 9 banks, chorus and phaser. Tested offline only (SDK host simulator); not yet run on a device. Needs MPC OS 3.10.1 or later.",
- "screenshot": "https://raw.githubusercontent.com/chighja/pluto-mpc/v2.1.1/docs/previews/pluto-osc.jpg",
+ "summary": "Jupiter-8-style 8-voice analog polysynth on the Ju-08 voice engine, with HPF, 12/24 dB low-pass, Poly/Dual/Unison/Solo modes and 128 presets in 13 banks (incl. Jupiter Pad), chorus and phaser. Tested offline only (SDK host simulator); not yet run on a device. Needs MPC OS 3.10.1 or later.",
+ "screenshot": "https://raw.githubusercontent.com/chighja/pluto-mpc/v3.0.0/docs/previews/pluto-osc.jpg",
  "asset_pattern": "*-mpc-armv7.zip"
 }

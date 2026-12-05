@@ -1,7 +1,7 @@
 {
   "name": "Pluto",
   "manufacturer": "BIG1990",
-  "version": "2.1.1",
+  "version": "3.0.0",
   "format": "vst2",
   "kind": "instrument",
   "uid": "BhWB",
@@ -10,7 +10,7 @@
   "category": "Synth",
   "file32": "VST/pluto-arm32.so",
   "file64": "VST/pluto-arm64.so",
-  "description": "Pluto: a Jupiter-8-style 8-voice analog polysynth with chorus, phaser and a bus limiter that keeps big chords clean. 105 presets in 9 banks.",
+  "description": "Pluto: a Jupiter-8-style 8-voice analog polysynth built on the Ju-08 voice engine (drifting analog oscillators, OTA-style filter), with chorus, phaser and a bus limiter. 128 presets.",
   "author": "BIG1990",
   "url": "",
   "license": "MIT"
